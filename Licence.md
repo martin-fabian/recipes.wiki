@@ -1,1 +1,1 @@
-Receptoland is gonna be used for personal use only like opensource to store favourite recipes.
+Receptoland is gonna be used for personal use only like opensource to store favourite recipes but not only them. There is gonna be also TODO task board, internetcheck tool and some other userfull things.
